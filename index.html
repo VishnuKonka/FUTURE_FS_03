@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <title>Electronics</title>
+</head>
+
+<body>
+
+  <nav>
+  <h1 class="logo">RGB SetUp</h1>
+
+  
+  <div class="menu-toggle" id="menuToggle">
+    ☰
+  </div>
+
+  <ul class="navlinks" id="navLinks">
+    <li><a href="#" onclick="homeLink()">Home</a></li>
+    <li><a href="#" onclick="aboutSection()">About</a></li>
+    <li><a href="#" onclick="productsSection()">Products</a></li>
+    <li><a href="#" onclick="contactSection()">Contact</a></li>
+  </ul>
+</nav>
+
+  <div class="container" id="homeLink">
+    <img src="/photos/setup7.jpeg">
+    <div class="text">
+      <h1>RGB SETUP</h1>
+      <p>
+        RGB Lighting This refers to LED lights installed in computer components fans, motherboards, RAM, cases that can
+        produce millions of colors by mixing these three primary colors.
+        It is used primarily for aesthetics and customization, allowing users to personalize the look of their computer.
+        ARGB Addressable RGB A more advanced type of RGB where each LED can be controlled individually, allowing for
+        complex, moving color patterns rainbow effects.
+      </p>
+      <button>Explore More</button>
+    </div>
+  </div>
+
+  <section class="collection" id="productsSection">
+    <h2> Meet Aura</h2>
+    <div class="products-grid">
+      <div class="card">
+        <img src="/photos/satup1.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup2.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup3.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$300.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup4.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$200.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup5.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$500.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup8.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$500.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup7.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup9.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup10.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup11.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup12.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup13.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup14.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup15.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+      <div class="card">
+        <img src="/photos/setup16.jpeg">
+        <h4>RGB GAMING SETUP</h4>
+        <P>$400.00</P>
+      </div>
+    </div>
+  </section><br>
+
+  <section class="info-section" >
+
+    <section class="about" id="aboutSection">
+      <h2>About Us</h2>
+      <p>An RGB setup involves using Red, Green, and Blue LED lighting to create a customized, immersive, and visually
+        appealing atmosphere for gaming, content creation, or productivity, offering over 16 million color combinations.
+        These setups often feature synchronized lighting across peripherals, internal computer components, and ambient
+        room lighting.</p>
+      <button onclick="showMore()">Learn More</button>
+    </section><br>
+    <section class="contact" id="contactSection">
+      <h2>Contact Us</h2>
+      <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="text" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="successMessage"></p>
+    </section>
+
+  </section>
+  <script src="./script.js"></script>
+  
+</body>
+
+</html>
